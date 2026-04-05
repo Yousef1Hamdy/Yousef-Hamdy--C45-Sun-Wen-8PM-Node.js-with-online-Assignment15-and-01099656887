@@ -1,0 +1,16 @@
+{
+  "name": "yousef-hamdy---c45-mon-thur-8pm-node.js-with-offline---saraha-application-and-01099656887",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "concurrently \"tsc --watch\" \"node --watch dist/index.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
